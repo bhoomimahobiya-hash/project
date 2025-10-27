@@ -1,0 +1,62 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f6f9fc;
+  margin: 0;
+}
+
+header {
+  background: #2e8b57;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  position: relative;
+}
+
+.logout-btn, .admin-link {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background: white;
+  color: #2e8b57;
+  padding: 6px 10px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.login-box {
+  width: 350px;
+  margin: 100px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-box input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.notification-section {
+  width: 80%;
+  margin: 20px auto;
+}
+
+.notification {
+  background: #fff;
+  border-left: 6px solid #2e8b57;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.add-notification {
+  width: 60%;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
